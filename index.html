@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رفيق منصف | Rafeek Monsef — Production Video</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Montserrat, Space Grotesk & Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Montserrat:wght@200;300;400;500;600;700;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#050302',
+                        eclipse: '#0A0604',
+                        fiery: '#FF5500',
+                        sunset: '#FF6A00',
+                        solarGold: '#FFAE00',
+                        amberLight: '#FFD27D',
+                        umber: '#6B1E00',
+                        darkUmber: '#3D1200',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'Cairo', 'sans-serif'],
+                        display: ['Space Grotesk', 'Cairo', 'sans-serif'],
+                        arabic: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Core Theme Variables */
+        :root {
+            --bg-obsidian: #050302;
+            --fiery: #FF5500;
+            --solar-gold: #FFAE00;
+            --glass-bg: rgba(16, 8, 4, 0.62);
+            --glass-border: rgba(255, 106, 0, 0.25);
+        }
+
+        body {
+            background-color: var(--bg-obsidian);
+            color: #ffffff;
+            overflow-x: hidden;
+            font-family: 'Cairo', 'Montserrat', sans-serif;
+        }
+
+        html[dir="ltr"] body {
+            font-family: 'Montserrat', 'Cairo', sans-serif;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050302;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #FF5500, #3D1200);
+            border-radius: 9999px;
+        }
+
+        /* Sleek Dark Glassmorphism Card */
+        .eclipse-glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 210, 125, 0.14);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .eclipse-glass:hover {
+            border-color: rgba(255, 174, 0, 0.55);
+            box-shadow: 0 14px 48px rgba(255, 85, 0, 0.22), inset 0 1px 0 rgba(255, 210, 125, 0.28);
+            transform: translateY(-4px);
+        }
+
+        /* Glowing Solar Eclipse Sphere */
+        .solar-sun {
+            background: radial-gradient(circle at 50% 62%, #FFD27D 0%, #FFAE00 24%, #FF6A00 50%, #FF5500 70%, #3D1200 98%);
+            box-shadow:
+                0 -20px 100px rgba(255, 106, 0, 0.65),
+                0 0 160px rgba(255, 85, 0, 0.45),
+                inset 0 -22px 65px rgba(255, 230, 140, 0.85),
+                inset 0 24px 90px rgba(61, 18, 0, 0.75);
+            animation: solarPulse 7s ease-in-out infinite alternate;
+        }
+
+        @keyframes solarPulse {
+            0% {
+                transform: translate(-50%, 0) scale(1);
+                box-shadow: 0 -20px 100px rgba(255, 106, 0, 0.6), 0 0 160px rgba(255, 85, 0, 0.4), inset 0 -22px 65px rgba(255, 230, 140, 0.82);
+            }
+            100% {
+                transform: translate(-50%, -8px) scale(1.035);
+                box-shadow: 0 -28px 130px rgba(255, 174, 0, 0.78), 0 0 200px rgba(255, 85, 0, 0.58), inset 0 -28px 80px rgba(255, 240, 175, 0.95);
+            }
+        }
+
+        /* R2 Metallic Emblem Glow */
+        .r2-emblem-wrap {
+            filter: drop-shadow(0 0 28px rgba(255, 106, 0, 0.7)) drop-shadow(0 12px 24px rgba(0, 0, 0, 0.9));
+            animation: emblemFloat 6s ease-in-out infinite alternate;
+        }
+
+        @keyframes emblemFloat {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-6px); }
+        }
+
+        /* Ambient Background Gradients */
+        .ambient-hero-bg {
+            background: radial-gradient(circle at 50% 42%, rgba(255, 85, 0, 0.3) 0%, rgba(107, 30, 0, 0.42) 36%, rgba(5, 3, 2, 1) 76%);
+        }
+
+        /* Wide Letter Spacing for English Uppercase */
+        html[dir="ltr"] .tracking-ultra {
+            letter-spacing: 0.3em;
+        }
+        html[dir="rtl"] .tracking-ultra {
+            letter-spacing: 0.02em;
+        }
+
+        /* Ambient Cursor Glow */
+        #cursor-glow {
+            pointer-events: none;
+            position: fixed;
+            width: 420px;
+            height: 420px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 106, 0, 0.14) 0%, rgba(255, 85, 0, 0.05) 35%, transparent 70%);
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            transition: opacity 0.3s ease;
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Solar Gradient Divider */
+        .solar-line {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #FF5500, #FFAE00, #FF5500, transparent);
+        }
+
+        /* Primary Solar Button */
+        .btn-solar {
+            background: linear-gradient(135deg, #FF5500 0%, #FFAE00 100%);
+            box-shadow: 0 0 28px rgba(255, 85, 0, 0.48);
+            transition: all 0.3s ease;
+        }
+        .btn-solar:hover {
+            box-shadow: 0 0 42px rgba(255, 174, 0, 0.78);
+            transform: translateY(-2px);
+        }
+
+        /* Filter Pill Active State */
+        .filter-btn.active {
+            background: linear-gradient(135deg, #FF5500, #FFAE00);
+            color: #050302;
+            border-color: transparent;
+            font-weight: 700;
+            box-shadow: 0 0 22px rgba(255, 106, 0, 0.55);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-fiery selection:text-white">
+
+    <!-- Ambient Cursor Glow -->
+    <div id="cursor-glow" class="hidden md:block"></div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[120] px-6 py-3 rounded-full eclipse-glass border border-solarGold/60 text-sm text-white flex items-center gap-3 opacity-0 pointer-events-none transition-all duration-300 translate-y-4">
+        <i class="fa-solid fa-fire text-solarGold"></i>
+        <span id="toast-message">تم الحفظ بنجاح</span>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <header class="fixed top-0 inset-x-0 z-50 px-4 sm:px-8 py-4">
+        <nav class="max-w-7xl mx-auto eclipse-glass rounded-full px-5 sm:px-7 py-3 flex items-center justify-between">
+            <!-- Compact R2 Brand Logo -->
+            <a href="#hero" class="flex items-center gap-3 group">
+                <span class="w-10 h-10 rounded-full bg-gradient-to-tr from-darkUmber via-umber to-fiery border border-solarGold/50 flex items-center justify-center shadow-[0_0_18px_rgba(255,106,0,0.55)] font-display font-black text-sm text-amberLight tracking-tighter">
+                    R2
+                </span>
+                <div class="leading-tight">
+                    <div class="font-display font-bold tracking-[0.14em] text-sm sm:text-base text-white group-hover:text-solarGold transition-colors" data-i18n="brand_name">رفيق منصف</div>
+                    <div class="text-[9px] uppercase tracking-[0.2em] text-solarGold/90 hidden sm:block" data-i18n="brand_sub">إنتاج الفيديو</div>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center gap-7 text-xs uppercase tracking-[0.18em] text-neutral-300">
+                <a href="#about" class="hover:text-solarGold transition-colors" data-i18n="nav_about">نبذة عني</a>
+                <a href="#projects" class="hover:text-solarGold transition-colors" data-i18n="nav_projects">أعمالي</a>
+                <a href="#services" class="hover:text-solarGold transition-colors" data-i18n="nav_services">الخدمات</a>
+                <a href="#contact" class="hover:text-solarGold transition-colors" data-i18n="nav_contact">تواصل</a>
+            </div>
+
+            <!-- Action Controls -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <button id="lang-toggle" class="px-4 py-2 rounded-full bg-fiery/25 border border-fiery/60 hover:bg-fiery text-xs font-bold text-white transition-all tracking-wider">
+                    EN
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================================================ -->
+    <!-- 1. HERO SECTION (Full Visible Banner + CTAs)     -->
+    <!-- ================================================ -->
+    <section id="hero" class="relative w-full bg-[#070402] pt-24 pb-12 flex flex-col items-center justify-center overflow-hidden">
+        <!-- Responsive Full-Width Banner Container (No Cropping) -->
+        <div class="relative w-full max-w-7xl mx-auto px-2 sm:px-6 flex justify-center">
+            <img id="hero-bg-img"
+                 src="watermarked_img_11066207867440465965.jpg"
+                 onerror="if(!this.dataset.triedFallback){this.dataset.triedFallback='1';this.src='Gemini_Generated_Image (4).jpeg';}else{this.src='https://placehold.co/1920x1080/070402/FFAA00?text=R2+RAFEEK+MONSEF';}"
+                 alt="Rafeek Monsef R2 Solar Eclipse Banner"
+                 class="w-full h-auto max-h-[75vh] object-contain rounded-2xl shadow-[0_0_60px_rgba(255,85,0,0.18)]">
+        </div>
+
+        <!-- Clean CTA Buttons Below the Banner Image -->
+        <div class="relative z-30 mt-8 px-6 text-center w-full max-w-4xl mx-auto">
+            <h1 class="sr-only" data-i18n="hero_name">RAFEEK MONSEF</h1>
+            <p class="sr-only" data-i18n="hero_subtitle">PRODUCTION VIDEO</p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <a href="#projects" class="btn-solar px-8 py-3.5 rounded-full text-xs sm:text-sm font-bold uppercase tracking-[0.16em] text-obsidian flex items-center gap-2.5">
+                    <span data-i18n="hero_cta_work">استكشف أعمالي</span>
+                    <i class="fa-solid fa-play text-xs"></i>
+                </a>
+                <a href="#contact" class="eclipse-glass px-8 py-3.5 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] text-white hover:text-solarGold flex items-center gap-2">
+                    <span data-i18n="hero_cta_contact">تواصل معي</span>
+                    <i class="fa-solid fa-paper-plane text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 2. ABOUT & PROFILE SECTION                       -->
+    <!-- ================================================ -->
+    <section id="about" class="relative py-20 px-6 max-w-6xl mx-auto z-10">
+        <div class="reveal eclipse-glass rounded-3xl p-8 sm:p-12 md:p-14 grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+            <!-- Profile Photo -->
+            <div class="md:col-span-5 flex justify-center">
+                <div class="relative w-64 h-64 sm:w-72 sm:h-72 rounded-2xl p-[2.5px] bg-gradient-to-tr from-[#FF5500] via-[#FFAA00] to-umber shadow-[0_0_45px_rgba(255,85,0,0.35)]">
+                    <div class="w-full h-full rounded-2xl overflow-hidden bg-eclipse relative group">
+                        <img id="profile-img"
+                             src="Gemini_Generated_Image_adc0480113b4b5bf.jpeg"
+                             onerror="if(!this.dataset.triedFallback){this.dataset.triedFallback='1';this.src='watermarked_img_3517198586777436060.jpg';}else{this.src='https://placehold.co/600x600/3D1200/FFAE00?text=RAFEEK+MONSEF';}"
+                             alt="Rafeek Monsef"
+                             class="w-full h-full object-cover object-top opacity-95 group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bio Copy -->
+            <div class="md:col-span-7 space-y-6">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.28em] text-sunset font-semibold" data-i18n="about_label">01 // نبذة عني</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold mt-2 leading-snug" data-i18n="about_heading">
+                        رفيق منصف — <span class="text-transparent bg-clip-text bg-gradient-to-r from-fiery to-solarGold">رؤية بصرية بلا حدود</span>
+                    </h2>
+                </div>
+                <p class="text-neutral-300 leading-relaxed text-sm sm:text-base font-light" data-i18n="about_text">
+                    أوثّق الفعاليات والاحتفالات بعدسة الآيفون، وأتولى المونتاج والتعليق الصوتي (Voice Over) لأقدّم لك عملاً متكاملاً جاهزاً للنشر. وأبتكر أيضاً صوراً وفيديوهات بالذكاء الاصطناعي على مستوى عالٍ من الاحترافية، لتبقى لحظاتك حيّة وتظهر علامتك التجارية بالشكل الذي تستحقه.
+                </p>
+
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-3 gap-4 pt-5 border-t border-fiery/25">
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-bold font-display text-solarGold">AI + 4K</div>
+                        <div class="text-[11px] sm:text-xs text-neutral-400 mt-1" data-i18n="stat_1">إنتاج بصري متقدم</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-bold font-display text-sunset">PRO</div>
+                        <div class="text-[11px] sm:text-xs text-neutral-400 mt-1" data-i18n="stat_2">جودة سينمائية</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-bold font-display text-fiery">R2</div>
+                        <div class="text-[11px] sm:text-xs text-neutral-400 mt-1" data-i18n="stat_3">هوية بصرية مميزة</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="solar-line max-w-5xl mx-auto opacity-40"></div>
+
+    <!-- ================================================ -->
+    <!-- 3. PROJECTS / PORTFOLIO GALLERY (Clean Empty)    -->
+    <!-- ================================================ -->
+    <section id="projects" class="relative py-24 px-6 max-w-7xl mx-auto z-10">
+        <div class="reveal text-center max-w-2xl mx-auto mb-12">
+            <span class="text-xs uppercase tracking-[0.28em] text-sunset font-semibold" data-i18n="projects_label">02 // معرض الأعمال</span>
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-wide mt-3 mb-4" data-i18n="projects_heading">
+                أبرز المشاريع
+            </h2>
+        </div>
+
+        <!-- Clean Coming Soon State -->
+        <div class="reveal max-w-3xl mx-auto eclipse-glass rounded-3xl p-10 sm:p-14 text-center space-y-5 border border-fiery/35">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-fiery/15 border border-fiery/40 flex items-center justify-center text-solarGold text-2xl shadow-[0_0_25px_rgba(255,85,0,0.25)]">
+                <i class="fa-solid fa-clapperboard"></i>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-bold text-white" data-i18n="empty_title">
+                جاري تجهيز ورفع الأعمال الجديدة قريباً
+            </h3>
+            <p class="text-neutral-400 text-sm leading-relaxed max-w-lg mx-auto" data-i18n="empty_desc">
+                يمكنك التواصل معي مباشرة عبر الهاتف أو البريد الإلكتروني لمشاهدة أحدث نماذج أعمالي في إعلانات الذكاء الاصطناعي، الريلز، والهويات البصرية.
+            </p>
+            <div class="pt-2">
+                <a href="#contact" class="btn-solar inline-flex items-center gap-2.5 px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-obsidian">
+                    <i class="fa-solid fa-paper-plane text-xs"></i>
+                    <span data-i18n="empty_cta">تواصل معي الآن</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="solar-line max-w-5xl mx-auto opacity-40"></div>
+
+    <!-- ================================================ -->
+    <!-- 4. SERVICES SECTION                              -->
+    <!-- ================================================ -->
+    <section id="services" class="relative py-24 px-6 max-w-6xl mx-auto z-10">
+        <div class="reveal text-center mb-14">
+            <span class="text-xs uppercase tracking-[0.28em] text-sunset font-semibold" data-i18n="services_label">03 // الخدمات</span>
+            <h2 class="text-3xl sm:text-5xl font-bold mt-3" data-i18n="services_heading">
+                كيف أساعد علامتك التجارية
+            </h2>
+        </div>
+
+        <div class="reveal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="eclipse-glass rounded-2xl p-6 space-y-4">
+                <div class="w-12 h-12 rounded-xl bg-fiery/20 border border-fiery/40 flex items-center justify-center text-solarGold text-xl">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <h3 class="text-base font-bold text-white" data-i18n="srv_1_title">إعلانات تجارية بالذكاء الاصطناعي</h3>
+                <p class="text-xs text-neutral-400 leading-relaxed" data-i18n="srv_1_desc">إنتاج مشاهد إعلانية سينمائية مبهرة بتقنيات الذكاء الاصطناعي التوليدي.</p>
+            </div>
+
+            <div class="eclipse-glass rounded-2xl p-6 space-y-4">
+                <div class="w-12 h-12 rounded-xl bg-fiery/20 border border-fiery/40 flex items-center justify-center text-solarGold text-xl">
+                    <i class="fa-solid fa-film"></i>
+                </div>
+                <h3 class="text-base font-bold text-white" data-i18n="srv_2_title">ريلز سينمائية ومونتاج</h3>
+                <p class="text-xs text-neutral-400 leading-relaxed" data-i18n="srv_2_desc">إيقاع مونتاج سريع، تصحيح ألوان احترافي، وهندسة صوتية تخطف الانتباه.</p>
+            </div>
+
+            <div class="eclipse-glass rounded-2xl p-6 space-y-4">
+                <div class="w-12 h-12 rounded-xl bg-fiery/20 border border-fiery/40 flex items-center justify-center text-solarGold text-xl">
+                    <i class="fa-solid fa-pen-nib"></i>
+                </div>
+                <h3 class="text-base font-bold text-white" data-i18n="srv_3_title">هوية بصرية وبوسترات</h3>
+                <p class="text-xs text-neutral-400 leading-relaxed" data-i18n="srv_3_desc">تصميم شعارات، منيوهات، وحملات سوشيال ميديا متكاملة تعكس قيمة مشروعك.</p>
+            </div>
+
+            <div class="eclipse-glass rounded-2xl p-6 space-y-4">
+                <div class="w-12 h-12 rounded-xl bg-fiery/20 border border-fiery/40 flex items-center justify-center text-solarGold text-xl">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+                <h3 class="text-base font-bold text-white" data-i18n="srv_4_title">تصوير وإنتاج بالآيفون</h3>
+                <p class="text-xs text-neutral-400 leading-relaxed" data-i18n="srv_4_desc">تصوير ميداني مرن وعالي الجودة مع إخراج ومونتاج سريع جاهز للنشر.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 5. CONTACT & FOOTER                              -->
+    <!-- ================================================ -->
+    <section id="contact" class="relative py-24 px-6 max-w-5xl mx-auto z-10">
+        <div class="reveal eclipse-glass rounded-3xl p-8 sm:p-12 md:p-14 relative overflow-hidden">
+            <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-fiery/25 blur-[95px] pointer-events-none"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 relative z-10">
+                <!-- Info -->
+                <div class="md:col-span-5 flex flex-col justify-between space-y-8">
+                    <div>
+                        <span class="text-xs uppercase tracking-[0.28em] text-sunset font-semibold" data-i18n="contact_label">04 // تواصل معي</span>
+                        <h2 class="text-3xl sm:text-4xl font-bold mt-3 leading-tight" data-i18n="contact_heading">
+                            لنصنع عملك <span class="text-solarGold">الاستثنائي القادم.</span>
+                        </h2>
+                        <p class="text-neutral-400 text-sm font-light mt-4 leading-relaxed" data-i18n="contact_desc">
+                            متاح لإنتاج الإعلانات التجارية بالذكاء الاصطناعي، الريلز الاحترافية، والهويات البصرية في مصر والخليج.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3 text-sm text-neutral-300">
+                            <span class="w-10 h-10 rounded-full border border-fiery/40 flex items-center justify-center text-solarGold">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                            <span data-i18n="location_text">مدينة العاشر من رمضان، مصر</span>
+                        </div>
+                        <a href="tel:+201126867335" class="flex items-center gap-3 text-sm text-neutral-300 hover:text-solarGold transition-colors">
+                            <span class="w-10 h-10 rounded-full border border-fiery/40 flex items-center justify-center text-solarGold">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                            </span>
+                            <span dir="ltr">+20 112 686 7335</span>
+                        </a>
+                        <a id="contact-email-link" href="mailto:elsupercheetos@gmail.com" class="flex items-center gap-3 text-sm text-neutral-300 hover:text-solarGold transition-colors">
+                            <span class="w-10 h-10 rounded-full border border-fiery/40 flex items-center justify-center text-solarGold">
+                                <i class="fa-solid fa-envelope"></i>
+                            </span>
+                            <span id="contact-email-text">elsupercheetos@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <form id="contact-form" class="md:col-span-7 space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-[11px] uppercase tracking-widest text-neutral-400 mb-2" data-i18n="form_name">الاسم</label>
+                            <input type="text" required placeholder="محمد / Alex" class="w-full px-4 py-3 rounded-xl bg-black/55 border border-fiery/35 focus:border-solarGold focus:outline-none text-sm text-white placeholder-neutral-600">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] uppercase tracking-widest text-neutral-400 mb-2" data-i18n="form_email">البريد الإلكتروني</label>
+                            <input type="email" required placeholder="name@example.com" class="w-full px-4 py-3 rounded-xl bg-black/55 border border-fiery/35 focus:border-solarGold focus:outline-none text-sm text-white placeholder-neutral-600">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] uppercase tracking-widest text-neutral-400 mb-2" data-i18n="form_message">تفاصيل المشروع</label>
+                        <textarea rows="4" required placeholder="..." class="w-full px-4 py-3 rounded-xl bg-black/55 border border-fiery/35 focus:border-solarGold focus:outline-none text-sm text-white placeholder-neutral-600 resize-none"></textarea>
+                    </div>
+                    <button type="submit" class="btn-solar w-full py-3.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-obsidian flex items-center justify-center gap-2">
+                        <span data-i18n="form_send">إرسال الرسالة</span>
+                        <i class="fa-solid fa-paper-plane text-xs"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 px-6 text-center border-t border-fiery/15 text-xs text-neutral-500 tracking-wider">
+        <p><span class="text-solarGold font-semibold" data-i18n="brand_name">رفيق منصف</span> — <span data-i18n="brand_sub">إنتاج الفيديو</span></p>
+    </footer>
+
+    <!-- ================================================ -->
+    <!-- JAVASCRIPT LOGIC                                 -->
+    <!-- ================================================ -->
+    <script>
+        // Translations Dictionary
+        const i18n = {
+            ar: {
+                brand_name: "رفيق منصف",
+                brand_sub: "إنتاج الفيديو",
+                nav_about: "نبذة عني",
+                nav_projects: "أعمالي",
+                nav_services: "الخدمات",
+                nav_contact: "تواصل",
+                hero_name: "رفيق منصف",
+                hero_subtitle: "إنتاج الفيديو",
+                hero_cta_work: "استكشف أعمالي",
+                hero_cta_contact: "تواصل معي",
+                about_label: "01 // نبذة عني",
+                about_heading: 'رفيق منصف — <span class="text-transparent bg-clip-text bg-gradient-to-r from-fiery to-solarGold">رؤية بصرية بلا حدود</span>',
+                about_text: "أوثّق الفعاليات والاحتفالات بعدسة الآيفون، وأتولى المونتاج والتعليق الصوتي (Voice Over) لأقدّم لك عملاً متكاملاً جاهزاً للنشر. وأبتكر أيضاً صوراً وفيديوهات بالذكاء الاصطناعي على مستوى عالٍ من الاحترافية، لتبقى لحظاتك حيّة وتظهر علامتك التجارية بالشكل الذي تستحقه.",
+                stat_1: "إنتاج بصري متقدم",
+                stat_2: "جودة سينمائية",
+                stat_3: "هوية بصرية مميزة",
+                projects_label: "02 // معرض الأعمال",
+                projects_heading: "أبرز المشاريع",
+                empty_title: "جاري تجهيز ورفع الأعمال الجديدة قريباً",
+                empty_desc: "يمكنك التواصل معي مباشرة عبر الهاتف أو البريد الإلكتروني لمشاهدة أحدث نماذج أعمالي في إعلانات الذكاء الاصطناعي، الريلز، والهويات البصرية.",
+                empty_cta: "تواصل معي الآن",
+                services_label: "03 // الخدمات",
+                services_heading: "كيف أساعد علامتك التجارية",
+                srv_1_title: "إعلانات تجارية بالذكاء الاصطناعي",
+                srv_1_desc: "إنتاج مشاهد إعلانية سينمائية مبهرة بتقنيات الذكاء الاصطناعي التوليدي.",
+                srv_2_title: "ريلز سينمائية ومونتاج",
+                srv_2_desc: "إيقاع مونتاج سريع، تصحيح ألوان احترافي، وهندسة صوتية تخطف الانتباه.",
+                srv_3_title: "هوية بصرية وبوسترات",
+                srv_3_desc: "تصميم شعارات، منيوهات، وحملات سوشيال ميديا متكاملة تعكس قيمة مشروعك.",
+                srv_4_title: "تصوير وإنتاج بالآيفون",
+                srv_4_desc: "تصوير ميداني مرن وعالي الجودة مع إخراج ومونتاج سريع جاهز للنشر.",
+                contact_label: "04 // تواصل معي",
+                contact_heading: 'لنصنع عملك <span class="text-solarGold">الاستثنائي القادم.</span>',
+                contact_desc: "متاح لإنتاج الإعلانات التجارية بالذكاء الاصطناعي، الريلز الاحترافية، والهويات البصرية في مصر والخليج.",
+                location_text: "مدينة العاشر من رمضان، مصر",
+                form_name: "الاسم",
+                form_email: "البريد الإلكتروني",
+                form_message: "تفاصيل المشروع",
+                form_send: "إرسال الرسالة",
+                toast_sent: "تم إرسال رسالتك بنجاح! سأتواصل معك قريباً."
+            },
+            en: {
+                brand_name: "RAFEEK MONSEF",
+                brand_sub: "PRODUCTION VIDEO",
+                nav_about: "About",
+                nav_projects: "Work",
+                nav_services: "Services",
+                nav_contact: "Contact",
+                hero_name: "RAFEEK MONSEF",
+                hero_subtitle: "PRODUCTION VIDEO",
+                hero_cta_work: "Explore Work",
+                hero_cta_contact: "Get in Touch",
+                about_label: "01 // Profile",
+                about_heading: 'Rafeek Monsef — <span class="text-transparent bg-clip-text bg-gradient-to-r from-fiery to-solarGold">Limitless Visual Vision</span>',
+                about_text: "I capture events and celebrations through the iPhone lens, handling editing and Voice Over to deliver complete, publish-ready productions. I also craft high-end AI-generated images and videos, keeping your moments alive and giving your brand the visual presence it deserves.",
+                stat_1: "Advanced Production",
+                stat_2: "Cinematic Quality",
+                stat_3: "Distinct Identity",
+                projects_label: "02 // Portfolio",
+                projects_heading: "Featured Projects",
+                empty_title: "New Projects Are Being Uploaded Soon",
+                empty_desc: "Reach out directly via phone or email to view my latest work in AI commercials, reels, and visual identities.",
+                empty_cta: "Contact Me Now",
+                services_label: "03 // Services",
+                services_heading: "How I Elevate Your Brand",
+                srv_1_title: "AI Commercial Production",
+                srv_1_desc: "Stunning cinematic commercial scenes generated through AI workflows.",
+                srv_2_title: "Cinematic Reels & Editing",
+                srv_2_desc: "Tight rhythm editing, pro color grading, and engaging sound design.",
+                srv_3_title: "Visual Identity & Posters",
+                srv_3_desc: "Logos, menus, and cohesive social campaigns crafted to stand out.",
+                srv_4_title: "iPhone Video Production",
+                srv_4_desc: "Agile, high-quality shooting and rapid editing ready for social platforms.",
+                contact_label: "04 // Connect",
+                contact_heading: 'Let’s Create Your Next <span class="text-solarGold">Masterpiece.</span>',
+                contact_desc: "Available for AI commercial ads, cinematic reels, and brand identities across Egypt and the Gulf.",
+                location_text: "10th of Ramadan City, Egypt",
+                form_name: "Your Name",
+                form_email: "Email Address",
+                form_message: "Project Details",
+                form_send: "Send Message",
+                toast_sent: "Message sent! I will get back to you soon."
+            }
+        };
+
+        let currentLang = 'ar';
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+            }, 3200);
+        }
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            const html = document.documentElement;
+            html.lang = lang;
+            html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+            document.getElementById('lang-toggle').textContent = lang === 'ar' ? 'EN' : 'عربي';
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (i18n[lang][key]) {
+                    el.innerHTML = i18n[lang][key];
+                }
+            });
+        }
+
+        document.getElementById('lang-toggle').addEventListener('click', () => {
+            applyLanguage(currentLang === 'ar' ? 'en' : 'ar');
+        });
+
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            showToast(i18n[currentLang].toast_sent);
+            e.target.reset();
+        });
+
+        const cursorGlow = document.getElementById('cursor-glow');
+        document.addEventListener('mousemove', (e) => {
+            cursorGlow.style.left = e.clientX + 'px';
+            cursorGlow.style.top = e.clientY + 'px';
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
